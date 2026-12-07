@@ -1074,3 +1074,22 @@
   }
  ]
 }
+,
+"2026-12-07": [
+  {
+   "match": "OC Kerkennah vs AS Soliman",
+   "competition": "Tunisie - Ligue 2",
+   "heure": "14:00",
+   "ligne": 1.75,
+   "hcp": "0.0",
+   "lb2": "0.75"
+  },
+  {
+   "match": "Teranga SC vs AS Saloum",
+   "competition": "Sénégal - Ligue 2",
+   "heure": "17:30",
+   "ligne": 1.75,
+   "hcp": "0.0",
+   "lb2": "0.75"
+  }
+]
